@@ -19,7 +19,8 @@ para indexar los packs de sonido públicos. Solo copia los packs CC0 incluidos e
 el código; no publica bibliotecas privadas, claves ni proyectos del autor.
 
 Conserva `index.html`, `assets/landing-orbit.css`, `assets/landing-app.js`, las imágenes
-`assets/elite-orbit.webp` y `assets/studio-lens.webp` y los respaldos `assets/demo-*.webp` al actualizar
+`assets/elite-orbit.webp` y `assets/studio-lens.webp`, los respaldos `assets/demo-*.webp` y el
+vídeo `assets/demo-text-edit.mp4` con su póster `assets/demo-text-edit-poster.jpg` al actualizar
 el bundle de `editor/`.
 
 Después de desplegar en Pages, verifica el acceso al estudio automático, el menú
