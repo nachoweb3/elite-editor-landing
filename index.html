@@ -15,7 +15,7 @@
 	<meta property="og:url" content="https://nachoweb3.github.io/elite-editor-landing/">
 	<meta property="og:image" content="https://nachoweb3.github.io/elite-editor-landing/assets/elite-orbit.webp">
 	<meta name="twitter:card" content="summary_large_image">
-	<link rel="stylesheet" href="assets/landing-orbit.css?v=4.2">
+	<link rel="stylesheet" href="assets/landing-orbit.css?v=4.3">
 	<script src="assets/landing-app.js?v=orbit-4.1" defer></script>
 </head>
 <body>
@@ -24,13 +24,16 @@
 		<div class="wrap header-inner">
 			<a class="wordmark" href="#inicio" aria-label="Elite Editor Studio, inicio"><span class="brand-mark" aria-hidden="true"></span><span>ELITE<span class="wordmark-editor"> EDITOR</span></span></a>
 			<nav class="lp-links" aria-label="Navegación principal">
-				<a href="#novedades">Novedades</a><a href="#demo">Demo</a><a href="#instalar">Instalación</a>
+				<a href="#novedades">Novedades</a><a href="#demo">Demo</a><a href="#instalar">Instalar en Windows</a>
 			</nav>
-			<a class="btn btn-outline header-launch" href="#abrir-editor" data-studio-entry data-open-label="Abrir Studio"><span data-studio-entry-label>Obtener Studio</span> <span aria-hidden="true">↗</span></a>
+			<div class="header-actions">
+				<a class="btn btn-star" href="https://github.com/nachoweb3/elite-editor" target="_blank" rel="noopener noreferrer" aria-label="Star Elite Editor on GitHub"><span aria-hidden="true">★</span><span class="star-long">Star on GitHub</span></a>
+				<a class="btn btn-outline header-launch" href="#abrir-editor" data-studio-entry data-open-label="Abrir Studio"><span data-studio-entry-label>Obtener Studio</span> <span aria-hidden="true">↗</span></a>
+			</div>
 			<button type="button" class="lp-menu-btn" aria-controls="lp-mobile-menu" aria-expanded="false" aria-label="Abrir menú de navegación"><span></span><span></span></button>
 		</div>
 		<nav class="mobile-menu" id="lp-mobile-menu" aria-label="Navegación móvil" hidden>
-			<a href="#novedades">Novedades</a><a href="#demo">Demo interactiva</a><a href="#instalar">Instalación</a><a href="#abrir-editor" data-studio-entry data-open-label="Abrir Studio automático"><span data-studio-entry-label>Obtener Studio automático</span> <span aria-hidden="true">↗</span></a>
+			<a href="#novedades">Novedades</a><a href="#demo">Demo interactiva</a><a href="#instalar">Instalar en Windows</a><a href="https://github.com/nachoweb3/elite-editor" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">★</span> Star on GitHub <span aria-hidden="true">↗</span></a><a href="#abrir-editor" data-studio-entry data-open-label="Abrir Studio automático"><span data-studio-entry-label>Obtener Studio automático</span> <span aria-hidden="true">↗</span></a>
 		</nav>
 	</header>
 	<main id="contenido" tabindex="-1">
@@ -41,7 +44,8 @@
 					<h1 id="hero-title">Del bruto<br>al <em>corte final.</em></h1>
 					<p class="hero-description">Monta uno o varios vídeos en el orden que tú elijas. Después afina las capas, el sonido y los cortes en la misma línea de tiempo.</p>
 					<div class="hero-actions">
-						<a class="btn btn-primary" href="#abrir-editor" data-studio-entry data-open-label="Abrir Studio automático"><span data-studio-entry-label>Obtener Studio automático</span> <span aria-hidden="true">↗</span></a>
+						<a class="btn btn-primary" href="#instalar">Instalar en Windows <span aria-hidden="true">↓</span></a>
+						<a class="btn btn-star" href="https://github.com/nachoweb3/elite-editor" target="_blank" rel="noopener noreferrer" aria-label="Star Elite Editor on GitHub"><span aria-hidden="true">★</span><span class="star-long">Star on GitHub</span></a>
 						<a class="btn btn-text" href="#demo"><span class="play-icon" aria-hidden="true">▶</span> Probar la demo</a>
 					</div>
 					<p class="hero-meta">Windows x64 <span aria-hidden="true">/</span> Gratuito <span aria-hidden="true">/</span> Código abierto</p>
@@ -187,6 +191,7 @@
 					<p data-release-status role="status">Beta v0.3.0-beta.5 · Descomprime el ZIP en una carpeta.</p>
 					<div class="install-actions">
 						<a class="btn btn-primary" href="https://github.com/nachoweb3/elite-editor/releases/download/v0.3.0-beta.5/Elite-Editor-Windows-x64-v0.3.0-beta.5.zip" data-release-link data-release-tag="v0.3.0-beta.5">Descargar ZIP para Windows <span aria-hidden="true">↓</span></a>
+						<a class="btn btn-outline" href="https://github.com/nachoweb3/elite-editor#quick-start-windows">Instalación en un paso <span aria-hidden="true">↗</span></a>
 						<a class="btn btn-text" href="https://github.com/nachoweb3/elite-editor/blob/v0.3.0-beta.5/studio/README.md">Guía de instalación <span aria-hidden="true">↗</span></a>
 					</div>
 					<ol class="setup-steps">
@@ -194,7 +199,7 @@
 						<li>Extrae todo el ZIP a una carpeta y ejecuta <code>INICIAR_ESTUDIO.cmd</code>.</li>
 						<li>La pestaña del estudio automático se abre al arrancar.</li>
 					</ol>
-					<p class="setup-note">El ZIP incluye la interfaz preparada. Para montar grabaciones con audio, configura Whisper desde la guía.</p>
+					<p class="setup-note">El ZIP incluye la interfaz preparada. Para montar grabaciones con audio, configura Whisper desde la guía. ¿Prefieres que el instalador prepare Node.js, Bun y FFmpeg por ti? Descarga el repositorio y ejecuta <code>INSTALL_ELITE_EDITOR.cmd</code> o <code>INSTALL_STUDIO.cmd</code>: <a class="legacy-link" href="https://github.com/nachoweb3/elite-editor#quick-start-windows">instalación en un paso ↗</a>.</p>
 				</div>
 				<div class="studio-access">
 					<h4>¿Studio ya está abierto?</h4>
@@ -220,7 +225,7 @@
 		</section>
 	</main>
 	<footer class="site-footer">
-		<div class="wrap footer-inner"><a class="wordmark" href="#inicio"><span class="brand-mark" aria-hidden="true"></span> ELITE EDITOR</a><span>Estudio de vídeo local de @nacho_web3</span><a href="https://github.com/nachoweb3/elite-editor">Código fuente <span aria-hidden="true">↗</span></a></div>
+		<div class="wrap footer-inner"><a class="wordmark" href="#inicio"><span class="brand-mark" aria-hidden="true"></span> ELITE EDITOR</a><span>Estudio de vídeo local de @nacho_web3</span><span class="footer-links"><a href="#instalar">Instalar en Windows</a> <a href="https://github.com/nachoweb3/elite-editor" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">★</span> Star on GitHub</a> <a href="https://github.com/nachoweb3/elite-editor">Código fuente <span aria-hidden="true">↗</span></a></span></div>
 	</footer>
 </body>
 </html>
